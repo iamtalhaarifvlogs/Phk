@@ -41,6 +41,7 @@ export const Route = createRootRoute({
   component: () => (
     <html lang="en" className="antialiased" suppressHydrationWarning>
       <head>
+<script src="https://analytics.ahrefs.com/analytics.js" data-key="b2FtgEZq782vAeh3iojJwA" async></script>
         <HeadContent />
       </head>
       <body className="bg-bg text-fg">
