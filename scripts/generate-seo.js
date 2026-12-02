@@ -101,7 +101,7 @@ const blogSlugs = [
 const uniqueBlogSlugs = [...new Set(blogSlugs)]
 
 const blogUrlEntries = uniqueBlogSlugs
-  .map((slug) => `  <url><loc>${domain}/blogs/${slug}</loc><priority>0.7</priority></url>`)
+  .map((slug) => `  <url><loc>${domain}/blogs#${slug}</loc><priority>0.7</priority></url>`)
   .join('\n')
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
